@@ -1,0 +1,3 @@
+method,mean_cum,cum_std_across_seeds,missed,false,crit_cont,escalations,lead,risk_exposure_original,max_q_original,variant,false_rate,lead_pooled,lead_turbine,risk_exposure_gamma0,max_q_gamma0,n_intervened
+dqn_original_constrained,-0.29116,0.03107,0.33,10.67,0,8.0,20.69,63.06,0.8877,original_constrained,0.8205128205128206,20.69047619047619,20.85714285714286,63.05883333333333,0.909,7.666666666666667
+dqn_gamma0_constrained,-0.28314,0.06026,1.33,8.67,0,5.33,21.78,82.61,0.909,gamma0_constrained,0.6666666666666666,21.77777777777778,22.43333333333333,82.6145,0.909,6.666666666666667

@@ -1,0 +1,9 @@
+# The official PyTorch CPU index is supplementary; PyPI remains the primary
+# index for all other packages.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.5.1
+pandas==3.0.5
+scikit-learn==1.9.0
+torch==2.13.0
+gymnasium==1.3.0
+openpyxl==3.1.5

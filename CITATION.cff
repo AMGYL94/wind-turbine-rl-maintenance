@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Reinforcement Learning for Wind Turbine Maintenance Decision Support"
+abstract: "Reproducible research artifact for sequential wind turbine maintenance decision support using safety-constrained deep reinforcement learning and real SCADA-derived health trajectories."
+type: software
+authors:
+  - family-names: "Elgammal"
+    given-names: "Ahmed"
+  - family-names: "Ali"
+    given-names: "Yasmin"
+version: "1.0.0"
+date-released: "2026-12-01"
+repository-code: "https://github.com/AMGYL94/wind-turbine-rl-maintenance"
+license: MIT
+keywords:
+  - "wind turbine maintenance"
+  - "sequential decision support"
+  - "deep reinforcement learning"
+  - "safety constraints"
+  - "SCADA"
+references:
+  - type: data
+    title: "Wind Turbine SCADA Data For Early Fault Detection"
+    authors:
+      - family-names: "Gück"
+        given-names: "Christian"
+      - family-names: "Roelofs"
+        given-names: "Cyriana"
+    year: 2025
+    version: "6"
+    doi: "10.5281/zenodo.15846963"
+    license: "CC-BY-SA-4.0"
+  - type: article
+    title: "CARE to Compare: A Real-World Benchmark Dataset for Early Fault Detection in Wind Turbine Data"
+    authors:
+      - family-names: "Gück"
+        given-names: "Christian"
+      - family-names: "Roelofs"
+        given-names: "Cyriana M. A."
+      - family-names: "Faulstich"
+        given-names: "Stefan"
+    year: 2024
+    journal: "Data"
+    volume: 9
+    issue: 12
+    start: 138
+    doi: "10.3390/data9120138"
+    license: "CC-BY-4.0"

@@ -1,0 +1,8 @@
+turbine_id,anomaly_episodes,normal_episodes,persistence_missed,persistence_false,dqn_seed0_missed,dqn_seed0_false,dqn_seed1_missed,dqn_seed1_false,dqn_seed2_missed,dqn_seed2_false,dqn_missed_mean,dqn_false_mean
+12,2,1,0,1,0,1,0,1,0,1,0.0,1.0
+16,1,2,1,1,0,2,0,1,0,2,0.0,1.666666666666667
+23,1,2,1,1,0,2,0,2,0,1,0.0,1.666666666666667
+34,1,2,0,1,0,2,0,0,0,2,0.0,1.333333333333333
+35,1,2,0,2,0,2,1,1,0,1,0.3333333333333333,1.333333333333333
+42,1,1,0,1,0,1,0,1,0,1,0.0,1.0
+53,1,3,1,3,0,2,0,3,0,3,0.0,2.666666666666667
